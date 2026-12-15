@@ -1,0 +1,22 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at top left, #31205e 0%, transparent 50%),
+    radial-gradient(ellipse at bottom right, #4a164b 0%, transparent 50%),
+    #0b0b1d;
+}
+
+button {
+  font-family: inherit;
+}
